@@ -1,0 +1,49 @@
+# IVO Advocacia e Consultoria Jurídica
+
+> Escritório de advocacia no Lago Sul, em Brasília (DF). Contencioso cível e trabalhista e consultoria, com atuação no TJDFT, no TRT da 10ª Região e nos Tribunais Superiores (STJ, STF e TST). Atendimento na sede ou por videoconferência. O site mantém calculadoras de uso gratuito, sem comprometimento ou cadastro, com dados públicos (ANS, Banco Central, INSS, ANEEL).
+
+Endereço: SHIS QI 9, Conjunto 15, Casa 3, Lago Sul, Brasília - DF, CEP 71625-150
+Contato: mateus.ivo@advdf.com.br
+Registro: OAB/DF nº 12522/26 · CNPJ 68.966.271/0001-30
+
+## Áreas de atuação
+- [Direito Bancário](https://advocaciaivo.adv.br/atuacao/direito-bancario/): Contratos de empréstimo e financiamento, consignados, cartões, juros, tarifas e fraudes.
+- [Direito à Saúde](https://advocaciaivo.adv.br/atuacao/direito-a-saude/): Cobertura, reajustes, prazos de atendimento e rescisão de planos de saúde.
+- [Direito Imobiliário](https://advocaciaivo.adv.br/atuacao/direito-imobiliario/): Imóveis na planta, distrato, compra e venda, locação e condomínio.
+- [Direito do Trabalho](https://advocaciaivo.adv.br/atuacao/direito-do-trabalho/): Rescisão, verbas não pagas, horas extras, FGTS, vínculo de emprego e acidentes de trabalho.
+- [Direito Empresarial](https://advocaciaivo.adv.br/atuacao/direito-empresarial/): Sociedades, acordos de sócios, contratos empresariais e recuperação de créditos.
+- [Consultoria e Contratos](https://advocaciaivo.adv.br/atuacao/consultoria-e-contratos/): Elaboração e revisão de contratos, notificações, pareceres e LGPD.
+- [Responsabilidade Civil](https://advocaciaivo.adv.br/atuacao/responsabilidade-civil/): Reparação de danos materiais e morais, acidentes e seguros.
+- [Direito do Consumidor](https://advocaciaivo.adv.br/atuacao/direito-do-consumidor/): Cobranças, negativação, serviços essenciais e defeitos de produtos e serviços.
+- [Tribunais Superiores](https://advocaciaivo.adv.br/atuacao/tribunais-superiores/): Recursos, memoriais, despachos e sustentação oral no STJ, no STF e no TST.
+
+## Ferramentas (calculadoras de uso gratuito, sem comprometimento ou cadastro)
+- [Reajuste do plano de saúde](https://advocaciaivo.adv.br/ferramentas/reajuste-do-plano/): Calcule o reajuste do plano de saúde: informe a mensalidade antes e depois do aumento e compare com o limite da ANS do período, já incluído na calculadora.
+- [Prazo máximo de atendimento do plano](https://advocaciaivo.adv.br/ferramentas/prazo-do-plano/): Consulta, exame, terapia ou cirurgia: calcule o prazo máximo que o plano de saúde tem para garantir o atendimento, conforme a Resolução Normativa 566/2022 da ANS.
+- [Carência do plano de saúde](https://advocaciaivo.adv.br/ferramentas/carencia-do-plano/): Calcule a carência do plano de saúde: 24 horas para urgência e emergência, 180 dias para os demais casos e 300 dias para parto, conforme a Lei 9.656/1998.
+- [Descontos que você não autorizou](https://advocaciaivo.adv.br/ferramentas/descontos-nao-autorizados/): Consignado, cartão RMC ou associação que você não contratou? Some os descontos no benefício do INSS, no salário ou na conta e veja a regra da devolução em dobro.
+- [Limite de descontos no benefício do INSS](https://advocaciaivo.adv.br/ferramentas/margem-consignavel/): Calcule a margem consignável do benefício do INSS: compare os descontos de empréstimo e de cartão consignado (RMC e RCC) com o limite de 45% fixado em lei.
+- [Juros do empréstimo e média do Banco Central](https://advocaciaivo.adv.br/ferramentas/juros-do-emprestimo/): Calcule a taxa real do seu empréstimo e compare com a média do Banco Central para o mesmo tipo de crédito (pessoal, consignado, veículo) no mês da contratação.
+- [Conta de luz acima do normal](https://advocaciaivo.adv.br/ferramentas/conta-de-luz/): Conta de energia muito acima do normal ou cobrança de recuperação de consumo? Compare o consumo em kWh com a média dos meses anteriores, que está no histórico da fatura.
+- [Corte de energia por conta atrasada](https://advocaciaivo.adv.br/ferramentas/corte-de-energia/): Corte de energia por falta de pagamento: confira o aviso prévio de 15 dias, o limite de 90 dias do vencimento e os dias em que o corte é proibido, conforme a ANEEL.
+- [Soma de cobranças indevidas](https://advocaciaivo.adv.br/ferramentas/restituicao-em-dobro/): Some as cobranças indevidas que você pagou e veja a referência da devolução em dobro prevista no art. 42 do Código de Defesa do Consumidor.
+- [Prazo para o nome sair do cadastro depois do pagamento](https://advocaciaivo.adv.br/ferramentas/baixa-da-negativacao/): Pagou a dívida e o nome continua negativado? Calcule a data limite de cinco dias úteis para o credor pedir a baixa do registro, conforme a Súmula 548 do STJ.
+- [Prazo de entrega do imóvel na planta](https://advocaciaivo.adv.br/ferramentas/entrega-do-imovel/): Calcule a data limite de entrega do imóvel na planta com a tolerância de 180 dias do art. 43-A da Lei 4.591/1964 e veja quantos meses de atraso já se passaram.
+- [Distrato do imóvel na planta](https://advocaciaivo.adv.br/ferramentas/distrato-do-imovel/): Desistiu do imóvel na planta ou a construtora atrasou? Calcule quanto a Lei 13.786/2018 permite reter (25% ou 50%) e o prazo para a devolução.
+- [O que entra na rescisão](https://advocaciaivo.adv.br/ferramentas/verbas-da-rescisao/): Sem justa causa, pedido de demissão, justa causa ou acordo: veja as verbas que a lei prevê em cada caso, o aviso prévio e o prazo de dez dias para o pagamento.
+- [Prazo para o pagamento da rescisão](https://advocaciaivo.adv.br/ferramentas/atraso-da-rescisao/): A empresa tem dez dias, contados do término do contrato, para pagar a rescisão. Informe as datas e veja se o prazo foi cumprido e o que a CLT prevê para o atraso.
+- [Horas extras não pagas](https://advocaciaivo.adv.br/ferramentas/horas-extras/): Calcule o valor da sua hora extra com o adicional mínimo de 50% previsto na Constituição e veja uma referência do que as horas não pagas representam por mês.
+- [FGTS não depositado](https://advocaciaivo.adv.br/ferramentas/fgts-nao-depositado/): O empregador deve depositar 8% do salário no FGTS todo mês. Informe o salário e os meses em aberto do extrato e veja a referência dos depósitos que faltam.
+- [Organize seu caso](https://advocaciaivo.adv.br/ferramentas/organize-seu-caso/): Responda a perguntas que mudam conforme o seu caso e receba um resumo da situação: pontos de atenção, o que a lei prevê em termos gerais e documentos.
+
+## Artigos
+- [Desconto de empréstimo consignado que eu não fiz: o que fazer](https://advocaciaivo.adv.br/artigos/emprestimo-consignado-que-nao-fiz/): Apareceu um desconto de consignado que você não reconhece no contracheque ou no benefício do INSS? Veja como conferir, o que guardar e quais caminhos a lei oferece.
+- [Paguei a dívida e meu nome continua negativado: qual é o prazo](https://advocaciaivo.adv.br/artigos/nome-negativado-depois-de-pagar/): Depois de quitar a dívida, o credor tem cinco dias úteis para pedir a retirada do seu nome dos cadastros. Entenda a regra e o que fazer.
+- [O plano de saúde negou cobertura: o que fazer, passo a passo](https://advocaciaivo.adv.br/artigos/plano-de-saude-negou-cobertura/): Cirurgia, exame ou medicamento negado pelo plano? Veja o que pedir por escrito, os documentos e o que diz a lei sobre urgência, carência e rol da ANS.
+- [Reajuste do plano de saúde: como conferir se o aumento está correto](https://advocaciaivo.adv.br/artigos/reajuste-do-plano-de-saude-como-conferir/): Reajuste anual, por faixa etária ou de plano coletivo: entenda as regras, o teto da ANS para planos individuais e como fazer a conta do percentual aplicado.
+- [Atraso na entrega do imóvel na planta: a tolerância de 180 dias](https://advocaciaivo.adv.br/artigos/atraso-na-entrega-de-imovel-na-planta/): A construtora pode atrasar a entrega até 180 dias, se o contrato prever. Depois disso, a lei dá ao comprador duas opções. Entenda a regra do art. 43-A da Lei 4.591/1964.
+
+## Páginas
+- [O Escritório](https://advocaciaivo.adv.br/escritorio/)
+- [Equipe](https://advocaciaivo.adv.br/profissionais/): Mateus Ivo, Advogado (OAB/DF nº 89.193); João Mendonça de Amorim Filho, Advogado (OAB/PE nº 2.633 · OAB/DF nº 442-A, suplementar); João Roberto de Amorim Malheiro, Assessor Jurídico
+- [Contato](https://advocaciaivo.adv.br/contato/)
