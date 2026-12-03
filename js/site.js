@@ -119,6 +119,64 @@
     Object.keys(porId).forEach(function (id) { var h = document.getElementById(id); if (h) ioS.observe(h); });
   }
 
+  // ------------------------------------------------- fotos que trocam --
+  // [data-troca]: as fotos passam sozinhas a cada 6 s. As setas trocam na mão,
+  // o botão de pausa segura a troca e, no celular, vale arrastar para o lado.
+  // Com "reduzir movimento" ligado no aparelho, começam paradas.
+  var ICO = {
+    ant: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H6M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    prox: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    pausa: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6v12M15 6v12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>',
+    toca: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6.5v11l8.5-5.5z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>'
+  };
+  Array.prototype.forEach.call(document.querySelectorAll('[data-troca]'), function (fig) {
+    var fotos = fig.querySelectorAll('picture');
+    if (fotos.length < 2) return;
+    var i = 0, timer = null, dentro = false;
+    var rodando = !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    var barra = document.createElement('div');
+    barra.className = 'n-troca__barra';
+    barra.innerHTML = '<button type="button" class="n-troca__btn" data-t="ant" aria-label="Foto anterior">' + ICO.ant + '</button>' +
+      '<span class="n-troca__conta"></span>' +
+      '<button type="button" class="n-troca__btn" data-t="prox" aria-label="Próxima foto">' + ICO.prox + '</button>' +
+      '<button type="button" class="n-troca__btn" data-t="pausa"></button>';
+    fig.appendChild(barra);
+    var conta = barra.querySelector('.n-troca__conta'), pausa = barra.querySelector('[data-t="pausa"]');
+    function mostra(n) {
+      i = (n + fotos.length) % fotos.length;
+      Array.prototype.forEach.call(fotos, function (p, k) { p.classList.toggle('ativa', k === i); });
+      conta.textContent = (i + 1) + ' / ' + fotos.length;
+    }
+    function agenda() {
+      clearInterval(timer); timer = null;
+      if (rodando && !dentro && !document.hidden) timer = setInterval(function () { mostra(i + 1); }, 6000);
+    }
+    function botao() {
+      pausa.innerHTML = rodando ? ICO.pausa : ICO.toca;
+      pausa.setAttribute('aria-label', rodando ? 'Pausar a troca de fotos' : 'Retomar a troca de fotos');
+    }
+    function passo(d) { mostra(i + d); conta.setAttribute('aria-live', 'polite'); agenda(); }
+    barra.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-t]'); if (!b) return;
+      var t = b.getAttribute('data-t');
+      if (t === 'pausa') { rodando = !rodando; botao(); agenda(); } else passo(t === 'prox' ? 1 : -1);
+    });
+    fig.addEventListener('mouseenter', function () { dentro = true; agenda(); });
+    fig.addEventListener('mouseleave', function () { dentro = false; agenda(); });
+    fig.addEventListener('focusin', function () { dentro = true; agenda(); });
+    fig.addEventListener('focusout', function () { dentro = false; agenda(); });
+    var x0 = null;
+    fig.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+    fig.addEventListener('touchend', function (e) {
+      if (x0 === null) return;
+      var dx = e.changedTouches[0].clientX - x0; x0 = null;
+      if (Math.abs(dx) > 40) passo(dx < 0 ? 1 : -1);
+    }, { passive: true });
+    document.addEventListener('visibilitychange', agenda);
+    fig.classList.add('n-troca--viva');
+    mostra(0); botao(); agenda();
+  });
+
   window.addEventListener('scroll', topoScroll, { passive: true });
   topoScroll();
 })();
