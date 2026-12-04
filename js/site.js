@@ -120,7 +120,7 @@
   }
 
   // ------------------------------------------------- fotos que trocam --
-  // [data-troca]: as fotos passam sozinhas a cada 6 s. As setas trocam na mão,
+  // [data-troca]: as fotos passam sozinhas a cada 4,5 s. As setas trocam na mão,
   // o botão de pausa segura a troca e, no celular, vale arrastar para o lado.
   // Com "reduzir movimento" ligado no aparelho, começam paradas.
   var ICO = {
@@ -149,7 +149,7 @@
     }
     function agenda() {
       clearInterval(timer); timer = null;
-      if (rodando && !dentro && !document.hidden) timer = setInterval(function () { mostra(i + 1); }, 6000);
+      if (rodando && !dentro && !document.hidden) timer = setInterval(function () { mostra(i + 1); }, 4500);
     }
     function botao() {
       pausa.innerHTML = rodando ? ICO.pausa : ICO.toca;

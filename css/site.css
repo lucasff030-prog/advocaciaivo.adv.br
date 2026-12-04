@@ -699,7 +699,7 @@ h1, h2 { font-family: var(--sc-font-titulo); }
 .n-troca { position: relative; margin: 0; aspect-ratio: 8 / 5; overflow: hidden; background: var(--verde-fundo); }
 /* Fotos que trocam (03/12/2026): passam sozinhas e também pelas setas; o botão de pausa segura a troca.
    Sem JavaScript, fica a primeira foto. O controle é montado por js/site.js. */
-.n-troca picture { position: absolute; inset: 0; opacity: 0; transition: opacity 1.1s ease; }
+.n-troca picture { position: absolute; inset: 0; opacity: 0; transition: opacity .9s ease; }
 .n-troca picture:first-child { opacity: 1; }
 .n-troca--viva picture:first-child { opacity: 0; }
 .n-troca--viva picture.ativa { opacity: 1; }
